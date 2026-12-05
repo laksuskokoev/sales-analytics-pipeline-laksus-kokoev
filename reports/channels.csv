@@ -1,0 +1,5 @@
+channel,orders,completed_orders,returned_orders,cancelled_orders,completion_rate_pct,return_share_pct,cancellation_share_pct,net_sales
+organic,2321,2003,165,153,86.3,7.11,6.59,11324700.0
+paid_search,1791,1553,129,109,86.71,7.2,6.09,8913500.0
+social,1198,1056,71,71,88.15,5.93,5.93,6143000.0
+referral,690,595,50,45,86.23,7.25,6.52,3386600.0
